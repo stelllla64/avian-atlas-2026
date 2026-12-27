@@ -1,0 +1,36 @@
+import { guardInput } from './guard';
+import { directLookup } from './direct';
+import { localFlow } from './localFlow';
+import { ChatBodySchema, type ChatEvent } from './events';
+import type { IndexEntry, Species } from '@/lib/data/schema';
+
+// GitHub Pages 没有服务端。仅复用原项目的字段查询和 BM25，不读取任何密钥。
+export async function browserAnswer(payload: unknown, entries: IndexEntry[], signal: AbortSignal) {
+  const body = ChatBodySchema.parse(payload);
+  const locale=body.locale;
+  const question=body.messages.at(-1)!.content.trim();
+  const knownNames=entries.flatMap(e=>Object.values(e.names));
+  const verdict=guardInput(question,locale,{knownNames,followUp:body.messages.length>1});
+  const rows:ChatEvent[]=[{t:'meta',mode:'local'}];
+  const get = async (id:string):Promise<Species|null>=>{
+    if (!entries.some(e=>e.id===id)) return null;
+    const res=await fetch('/data/species/'+id+'.json',{signal});
+    return res.ok ? (await res.json()) as Species : null;
+  };
+  if(!verdict.ok) {
+    rows.push({t:'final',answer:{mode:'local',content:verdict.reply,speciesIds:[],actions:[],citations:[],steps:[],blocked:verdict.reason}});
+  } else {
+    const match=await directLookup(question,body,entries,get);
+    if('answer' in match) {
+      for(const step of match.answer.steps) rows.push({t:'step',step});
+      rows.push({t:'final',answer:match.answer});
+    } else {
+      for await (const item of localFlow(match.question,locale,entries,get)) {
+        signal.throwIfAborted();
+        rows.push(item);
+      }
+    }
+  }
+  signal.throwIfAborted();
+  return new Response(rows.map(r=>JSON.stringify(r)).join('\n')+'\n',{headers:{'Content-Type':'application/x-ndjson; charset=utf-8'}});
+}
