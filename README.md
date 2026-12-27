@@ -9,6 +9,8 @@
 
 ### 在浏览器体验
 
+[打开羽迹](https://stelllla64.github.io/avian-atlas-2026/)　·　[作品介绍（在线）](https://stelllla64.github.io/avian-atlas-2026/intro/)　·　[技术文档 PDF](showcase/technical.pdf)　·　[介绍 PDF](showcase/brief.pdf)
+
 公开版使用独立的 `gh-pages` 分支，不需要注册、安装或填写密钥。推荐：听音识鸟 → 云雀示例 → 复听 → 图鉴四月 → 问问羽迹 → 查看八月 → 撤销。
 
 - **静态站**：中英文图鉴和地图、BirdNET 本地推理、关键词资料检索、字段与月份对比、测验、场馆和学校演示。第一次使用需在线加载图鉴与声音模型。图片只在本机预览。
