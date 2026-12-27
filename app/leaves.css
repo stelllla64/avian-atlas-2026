@@ -1,0 +1,638 @@
+/* 书页：原来的资料、图版和图表不变。章节用留白、墨绿与细线区分。 */
+body {
+  position: relative;
+  isolation: isolate;
+}
+body:before {
+  z-index: -1;
+  height: 100vh;
+  bottom: 0;
+  background: url(/ink/river.png) bottom center/cover;
+  mask-image: linear-gradient(to bottom, transparent 10%, #000 90%);
+  opacity: 0.37;
+}
+body:has(.nav-atlas[aria-current='page']):before {
+  opacity: 0.2;
+}
+body .paper-card,
+body .glass-panel {
+  box-shadow: none;
+  border-radius: var(--radius-card);
+  background-color: #fdfbf4d9;
+  border-color: #a499792e;
+}
+main > div > header .hand,
+main .atlas-heading h1 {
+  font-size: clamp(34px, 3.35vw, 54px);
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  line-height: 1.15;
+  margin: 0;
+}
+main > div > header .hand {
+  margin-bottom: 10px;
+}
+main > div > header > p {
+  font-size: 15px;
+  line-height: 1.85;
+  color: var(--color-ink-soft);
+}
+main > div > header > .journey-back,
+.natural-page > .journey-back {
+  font-size: 14px;
+  margin: 0 0 8px;
+}
+main > div > header > .journey-back:hover,
+.journey-back:hover {
+  color: var(--cinnabar);
+}
+main > div:not(.home-flow) > section:not([data-testid^='quiz']) .hand {
+  font-weight: 600;
+}
+.home-flow {
+  background: var(--color-paper);
+}
+.home-flow > .home-lead {
+  padding-top: clamp(32px, 7svh, 90px);
+}
+.home-flow .home-figures {
+  border-color: #9d7b434d;
+}
+.home-flow .home-figures dd.hand {
+  font-size: clamp(24px, 2.35vw, 42px);
+  color: #1e5046;
+}
+.home-flow .home-features .paper-card {
+  background: #faf7ec;
+  box-shadow: none;
+  border: 0;
+  border-top: 1px solid #9d7b43;
+  border-radius: 0;
+}
+.home-flow .home-features .paper-card:hover {
+  background: #e7e9dc;
+}
+.site-foot {
+  background: #f4f0e8e3;
+  border-top: 1px solid #74573224;
+}
+body :is(.watercolour-grid, .watercolour-compact).paper-card {
+  border-color: transparent;
+  background: none;
+  border-radius: 0;
+  transition:
+    transform 0.24s var(--ease-paper),
+    background 0.24s;
+}
+body .watercolour-grid.paper-card {
+  border-bottom: 1px solid #947c4f4a;
+  padding: 10px 5px 15px;
+  box-shadow: none;
+}
+body .watercolour-grid.paper-card:hover {
+  background: #fffdf683;
+  transform: translateY(-3px);
+  box-shadow: none;
+}
+body .watercolour-grid > img,
+body .watercolour-compact > img {
+  mix-blend-mode: multiply;
+  border-radius: 0;
+  mask-image:
+    linear-gradient(transparent, #000 9%, #000 89%, transparent),
+    linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  mask-composite: intersect;
+  transition: scale 0.5s var(--ease-paper);
+}
+.watercolour-grid:hover > img {
+  scale: 1.045;
+}
+body .watercolour-grid .bird-name,
+body .watercolour-compact .bird-name {
+  font-size: 18px;
+  font-family: var(--field-serif);
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+body .watercolour-grid .bird-latin,
+body .watercolour-compact .bird-latin {
+  font-family: Georgia, serif;
+  font-size: 15px;
+  font-weight: normal;
+  letter-spacing: 0;
+}
+body .gallery-entry {
+  background: none;
+  border: 0;
+  box-shadow: none;
+}
+.gallery-entry .field-link {
+  font-size: 13px;
+  color: var(--lake);
+}
+/* 识别：夜色在页首留出一条窄景。结果区恢复浅色，数字和声谱绝不被场景遮挡。 */
+.site-nav:has(:is(.nav-listen, .nav-quiz)[aria-current='page']) {
+  color: #f8eace;
+  background: #072631f7;
+  border-color: #eac48133;
+}
+.site-nav:has(:is(.nav-listen, .nav-quiz)[aria-current='page'])
+  :is(.nav-link[aria-current='page'], .nav-link:hover, .nav-lang:hover, .nav-more:hover) {
+  color: #fac37a;
+}
+.site-nav:has(:is(.nav-listen, .nav-quiz)[aria-current='page']) .nav-fly .nav-link {
+  color: #173c36;
+}
+.site-nav:has(:is(.nav-listen, .nav-quiz)[aria-current='page']) + .site-nav {
+  background: none;
+}
+:is(.nav-listen, .nav-quiz)[aria-current='page']:after {
+  height: 1px;
+}
+main > div:has(> .sound-grid, > [data-testid^='quiz']) {
+  padding-top: 0;
+  max-width: 1290px;
+}
+main > div:has(> .sound-grid, > [data-testid^='quiz']) > header {
+  position: relative;
+  isolation: isolate;
+  max-width: none;
+  padding: clamp(18px, 2.4svh, 34px) 0 clamp(25px, 3.55svh, 44px);
+  margin-bottom: 26px;
+}
+main > div:has(> .sound-grid, > [data-testid^='quiz']) > header:before {
+  content: '';
+  position: absolute;
+  inset: 0 calc((100% - 100vw) / 2) 0;
+  z-index: -1;
+  background:
+    linear-gradient(90deg, #082731f7 1%, #0d343df7 28%, #0e3038ad 57%, #0b28343f 100%),
+    url(/ink/night.png) left 53%/180% auto;
+}
+body:has(.nav-listen[aria-current]),
+body:has(.nav-quiz[aria-current]) {
+  overflow-x: clip;
+}
+main > div:has(> .sound-grid, > [data-testid^='quiz']) > header > h1 {
+  font-size: clamp(36px, 3.4vw, 52px);
+  color: #fff0ce;
+  font-weight: 500;
+  letter-spacing: 0.045em;
+}
+main > div:has(> .sound-grid, > [data-testid^='quiz']) > header > p {
+  max-width: 870px;
+  color: #e4eae1;
+  font-size: 15px;
+  line-height: 1.8;
+}
+main > div:has(> .sound-grid, > [data-testid^='quiz']) > header > .journey-back {
+  color: #f4ce96;
+  margin-bottom: 3px;
+}
+main > div:has(> .sound-grid, > [data-testid^='quiz']) > header:after {
+  content: '';
+  display: block;
+  width: 21%;
+  height: 1px;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  background: #eeb869;
+}
+body .identify-grid .paper-card {
+  border-radius: 3px;
+  background: #fdfbf5e6;
+}
+body .identify-grid > section:first-child > .paper-card:first-child {
+  background: linear-gradient(117deg, #fffcf4dc, #f5f5e6ed);
+  border: 1px dashed #8d856667;
+  padding: 21px 20px;
+}
+body .identify-grid > section:first-child > .paper-card:first-child button {
+  border-radius: 2px;
+}
+body .identify-grid .listen-samples {
+  background: transparent;
+  border: none;
+  border-top: 1px solid #9e80535c;
+  padding: 17px 2px;
+}
+body .listen-samples > div button {
+  border-radius: 0;
+  padding: 8px 12px;
+  background: transparent;
+  border-bottom: 1px solid #a8906445;
+}
+body .listen-samples > div button + button {
+  border-top: none;
+}
+body .listen-samples > div button:is(:hover, [aria-pressed='true']) {
+  background: #e9ebdc;
+}
+body .listen-samples .bird-name {
+  font-family: var(--field-serif);
+  font-size: 17px;
+  font-weight: 600;
+}
+body .listen-samples .bird-latin {
+  font-weight: 400;
+  font-size: 15px;
+}
+body .listen-samples img {
+  mix-blend-mode: multiply;
+}
+body .listen-rest {
+  border-radius: 2px;
+  min-height: 440px;
+  background:
+    linear-gradient(90deg, #0d2931f5, #092a30dd 34%, transparent 71%),
+    url(/ink/night.png) 61% 40% / cover;
+  align-items: flex-start;
+  justify-content: center;
+  text-align: left;
+  gap: 12px;
+  padding: 8%;
+}
+body .listen-rest:before,
+body .listen-rest:after,
+body .photo-intro:before {
+  display: none;
+}
+body .listen-rest h2.hand {
+  max-width: 55%;
+  font-size: clamp(32px, 3.1vw, 58px);
+  color: #fff1cf;
+}
+body .listen-rest > p {
+  max-width: 52%;
+  font-size: 16px;
+  line-height: 1.8;
+}
+body .listen-rest > p:last-child {
+  font-size: 14px;
+}
+body .photo-intro {
+  border: 1px solid #bc9b5b33;
+  border-radius: 2px;
+  background: url(/ink/river.png) center 80% / cover;
+  min-height: 450px;
+}
+body .photo-intro :is(p, h2) {
+  text-shadow: 0 1px 10px #fff5e5;
+}
+body .photo-intro .field-kicker {
+  color: var(--cinnabar);
+}
+body .listen-work .signal-panel {
+  border: 0;
+  padding: 0;
+  background: none;
+}
+body .signal-panel h2 {
+  font: 600 20px var(--ink-title);
+  color: var(--pine);
+}
+body .signal-panel small {
+  color: var(--pine);
+  letter-spacing: 0.05em;
+  font-size: 13px;
+}
+body .signal-panel canvas {
+  border-radius: 1px;
+  box-shadow: 0 0 0 1px #b3baa2;
+}
+body .review-call {
+  padding: 5px 0;
+}
+body .review-call audio {
+  height: 36px;
+}
+body .review-call button {
+  background: #f6eedc;
+  border-radius: 2px;
+  color: #704b20;
+  border: 1px solid #ab83554f;
+}
+body .review-call button:hover {
+  background: #82602d;
+  color: white;
+}
+body .listen-work .paper-card:has(> [data-testid='listen-results']) {
+  border: none;
+  border-top: 1px solid #95774965;
+  border-radius: 0;
+  background: none;
+  padding: 19px 0 5px;
+}
+body .listen-work [data-testid='listen-results'] .watercolour-compact {
+  padding: 0;
+  box-shadow: none;
+}
+body .listen-work [data-testid='listen-results'] .watercolour-compact > img {
+  width: 77px;
+  height: 77px;
+}
+body .listen-work [data-testid='listen-results'] li:first-child .bird-name {
+  font-size: 24px;
+}
+body .listen-work [data-testid='listen-results'] li:first-child .tabular-nums {
+  color: var(--cinnabar);
+  font-size: 34px;
+}
+body .match-links {
+  gap: 26px;
+  padding-top: 6px;
+}
+body .match-links a {
+  font-size: 14px;
+  color: #1a5249;
+}
+body .match-links a:hover {
+  color: var(--cinnabar);
+}
+body [data-testid^='quiz-']:is(section) {
+  background: #fcfaf2ed;
+  border-radius: 3px;
+  border: 0;
+  border-top: 1px solid #aa8d55b5;
+  box-shadow: 0 4px 32px #7e673712;
+}
+body [data-testid^='quiz-option-'] {
+  border-radius: 2px;
+}
+body [data-testid='quiz-play'] {
+  border-color: #d1b98a;
+  background: #153e3c;
+  color: #f9daa1;
+}
+body [data-testid='quiz-start'] {
+  background: #a1412a;
+  border-radius: 2px;
+}
+/* 跨页：展开水彩图版，保持所有物种字段、单位和原录音署名。 */
+main > .natural-page {
+  max-width: 1310px;
+  padding-top: clamp(14px, 2.3svh, 34px);
+}
+.natural-page > header {
+  margin-top: 10px;
+  border-bottom: 1px solid #95764b66;
+  padding-bottom: 20px;
+  align-items: center;
+}
+.natural-page h1.hand {
+  font: 600 clamp(44px, min(4.1vw, 6.8svh), 72px)/1.08 var(--ink-title);
+  letter-spacing: 0.04em;
+}
+.natural-page h1.hand .bird-latin {
+  font-size: clamp(22px, 2.1vw, 33px);
+  color: #7b6548;
+  letter-spacing: 0;
+  font-weight: 400;
+}
+.natural-page > header p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+.natural-page .profile-links {
+  align-items: center;
+  gap: 12px;
+}
+.natural-page .profile-links :is(a, button) {
+  box-shadow: none;
+  border-radius: 2px;
+  line-height: 1.2;
+  min-height: 39px;
+}
+.natural-page .profile-links .field-action {
+  background: #1b4a43;
+}
+.natural-page .profile-links .field-action:hover {
+  background: #96351f;
+}
+.natural-page .species-spread {
+  gap: clamp(24px, 3.5vw, 68px);
+  margin-top: 26px;
+}
+.natural-page .profile-art {
+  background: none;
+  justify-content: center;
+}
+.natural-page .profile-art:before {
+  background: url(/ink/river.png) bottom left/cover no-repeat;
+  inset: -2% -2% 0 -5%;
+  mask-image:
+    linear-gradient(0deg, transparent, #000 16%, #000 70%, transparent),
+    linear-gradient(90deg, transparent, #000 12%, #000 83%, transparent);
+  mask-composite: intersect;
+  opacity: 0.38;
+}
+.natural-page .profile-art img {
+  width: min(100%, 60svh, 610px);
+  filter: saturate(1.025);
+  mix-blend-mode: multiply;
+  mask-image:
+    radial-gradient(ellipse 65% 64% at 50% 49%, #000 58%, #0009 83%, transparent 100%),
+    linear-gradient(90deg, transparent, #000 9%, #000 91%, transparent),
+    linear-gradient(transparent, #000 10%, #000 90%, transparent);
+  mask-composite: intersect;
+  animation: none;
+}
+.natural-page .profile-art figcaption {
+  color: #595d51;
+  letter-spacing: 0.06em;
+  font: 13px/1.75 var(--field-serif);
+}
+body .species-spread aside > [data-testid='bird-call'] {
+  background:
+    linear-gradient(90deg, #0a2c31ee, #092a31a6),
+    url(/ink/night.png) 0% 50%/187% auto;
+  border: 0;
+  border-radius: 2px;
+  padding: 16px 20px;
+}
+body .species-spread [data-testid='bird-call'] :is(.mono, a) {
+  color: #f4ead0;
+}
+body .species-spread [data-testid='bird-call'] button {
+  color: #f7d18a;
+  border-color: #eccc8199;
+  background: #fdd78512;
+  width: 46px;
+  height: 46px;
+}
+body .species-spread [data-testid='bird-call'] canvas {
+  filter: brightness(2.2) saturate(0.65);
+}
+body .profile-facts {
+  border-color: #a4824a66;
+}
+body .profile-facts dl > div {
+  padding: clamp(8px, 1.4svh, 14px) 3px;
+  font-size: 15px;
+  border-color: #b19c6736;
+}
+body .profile-facts dl > div dt {
+  color: #455852;
+  font: 16px var(--field-serif);
+  letter-spacing: 0.06em;
+}
+body .profile-facts dl > div dd {
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  color: #1b423d;
+}
+body .profile-reading {
+  border-color: #ae8b5152;
+  gap: 42px;
+  margin-top: 26px;
+}
+body .profile-reading > section,
+body .natural-page > section {
+  background: #fcfbf2de;
+  border-radius: 2px;
+}
+body .profile-reading > section {
+  padding: 20px;
+  border: 0;
+}
+body .profile-reading .hand,
+body .natural-page > section h2 {
+  font-size: 28px;
+  font-weight: 600;
+}
+body .profile-range .range-preview {
+  border-radius: 0;
+}
+body .profile-months > div > div {
+  max-width: 55px;
+  background: linear-gradient(0deg, #527567, #1c5148);
+  transition: filter 0.26s;
+}
+body .profile-months > div:has(.range-open:hover) > div {
+  background: linear-gradient(0deg, #d59258, #9d3926);
+}
+body .profile-months > div span {
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 1023px) {
+  .natural-page .profile-art img {
+    width: min(100%, 410px);
+  }
+  body .listen-rest {
+    min-height: 340px;
+  }
+  body .listen-work [data-testid='listen-results'] .watercolour-compact > img {
+    height: 58px;
+    width: 58px;
+  }
+  body .listen-work [data-testid='listen-results'] li:first-child .bird-name {
+    font-size: 20px;
+  }
+}
+@media (max-width: 780px) {
+  body:before {
+    background-size: cover;
+    opacity: 0.28;
+  }
+  main > div > header .hand {
+    font-size: 34px;
+    line-height: 1.2;
+  }
+  main > div > header > p {
+    font-size: 14px;
+  }
+  main > div:has(> .sound-grid, > [data-testid^='quiz']) > header {
+    margin-bottom: 17px;
+    padding: 18px 0;
+  }
+  main > div:has(> .sound-grid, > [data-testid^='quiz']) > header > h1 {
+    font-size: 34px;
+  }
+  main > div:has(> .sound-grid, > [data-testid^='quiz']) > header > p {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+  body .listen-rest {
+    min-height: 300px;
+    background-position: 57% center;
+    background-size: cover;
+  }
+  body .listen-rest h2.hand {
+    font-size: 30px;
+  }
+  body .listen-rest > p {
+    font-size: 13px;
+  }
+  body .listen-rest > p:last-child {
+    font-size: 12px;
+  }
+  body .photo-intro {
+    min-height: 326px;
+  }
+  body .watercolour-grid .bird-name,
+  body .watercolour-compact .bird-name {
+    font-size: 16px;
+  }
+  body .watercolour-grid .bird-latin,
+  body .watercolour-compact .bird-latin {
+    font-size: 13px;
+  }
+  body .identify-grid ol li:first-child .bird-name {
+    font-size: 18px;
+  }
+  body .listen-work [data-testid='listen-results'] li:first-child .tabular-nums {
+    font-size: 25px;
+  }
+  body .listen-work [data-testid='listen-results'] .watercolour-compact {
+    gap: 8px;
+  }
+  body .listen-work [data-testid='listen-results'] .watercolour-compact > img {
+    height: 46px;
+    width: 46px;
+  }
+  body .match-links {
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .natural-page > header {
+    margin-top: 0;
+    padding-bottom: 14px;
+    gap: 10px;
+  }
+  .natural-page h1.hand {
+    font-size: 40px;
+  }
+  .natural-page h1.hand .bird-latin {
+    font-size: 21px;
+  }
+  .natural-page .profile-links {
+    gap: 7px;
+  }
+  .natural-page .profile-links :is(a, button) {
+    font-size: 13px;
+    min-height: 36px;
+    padding-inline: 8px;
+  }
+  .natural-page .species-spread {
+    margin-top: 6px;
+    gap: 12px;
+  }
+  .natural-page .profile-art img {
+    width: min(90%, 340px);
+  }
+  body .profile-reading {
+    gap: 15px;
+  }
+  body .profile-months > div span {
+    font-size: 10px;
+  }
+}
+
+/* 加载本地模型仍显示上一幕的鸟；不要在云雀示例中闪现其他物种。 */
+body .listen-rest[data-example='alauda-arvensis'] {
+  background-image: linear-gradient(90deg, #0d2931f5, #092a30dd 34%, transparent 71%), url(/ink/lark.png);
+}
+body .listen-rest[data-example='accipiter-nisus'] {
+  background-image: linear-gradient(90deg, #0d2931f5, #092a30dd 34%, transparent 71%), url(/ink/lake.png);
+}

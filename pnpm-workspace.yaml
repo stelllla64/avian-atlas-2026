@@ -1,0 +1,11 @@
+# 是否允许这些依赖在安装时运行自带的构建脚本。
+# 项目不需要它们（预编译文件已随包提供），保持关闭。
+allowBuilds:
+  '@parcel/watcher': false
+  '@swc/core': false
+  esbuild: false
+  onnxruntime-node: false
+  protobufjs: false
+
+# Windows 短路径解压，避免深层链接。
+nodeLinker: hoisted

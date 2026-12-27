@@ -1,0 +1,598 @@
+/* 猜鸟不露脸：独立的无鸟月湖，和有物种提示的试听场景区分。 */
+body:has(.nav-quiz[aria-current='page']) {
+  background: #072831;
+  --night-copy: #e5ebdf;
+}
+body:has(.nav-quiz[aria-current='page']):before {
+  height: 100dvh;
+  opacity: 1;
+  background:
+    linear-gradient(90deg, #06242ab8, transparent 70%),
+    url(/ink/lake.png) 65% center/cover;
+  mask-image: none;
+}
+body:has(.nav-quiz[aria-current='page']) .site-nav {
+  background: #05242c85;
+  backdrop-filter: blur(9px);
+}
+body:has(.nav-quiz[aria-current='page']) .site-foot {
+  margin-top: 0;
+  color: #ecdfc6;
+  background-color: #081e24aa;
+  border-color: #efd08433;
+}
+body:has(.nav-quiz[aria-current='page']) .site-foot :is(.hand, p) {
+  color: #ecdfc6;
+}
+main > div:has(> [data-testid^='quiz']) > header:before {
+  display: none;
+}
+main > div:has(> [data-testid^='quiz']) > header:after {
+  width: 75px;
+}
+main > div:has(> [data-testid='quiz-menu']) {
+  padding-top: clamp(70px, 14svh, 190px);
+  max-width: min(88%, 1580px);
+  padding-inline: 2vw;
+}
+main > div:has(> [data-testid='quiz-menu']) > header {
+  width: 50%;
+  margin-bottom: clamp(24px, 4svh, 44px);
+}
+main > div:has(> [data-testid='quiz-menu']) > header h1.hand {
+  font-size: clamp(50px, 5vw, 82px);
+  letter-spacing: 0.06em;
+  margin-bottom: 16px;
+}
+main > div:has(> [data-testid='quiz-menu']) > header > p {
+  max-width: 580px;
+  font: 18px/1.9 var(--field-serif);
+  color: #f3e8d0;
+  letter-spacing: 0.045em;
+  text-shadow: 0 1px 7px #061d20;
+}
+body section[data-testid='quiz-menu'] {
+  width: min(54%, 670px);
+  padding: 0;
+  border: 0;
+  background: none;
+  border-radius: 0;
+  color: #ffebca;
+  box-shadow: none;
+}
+body section[data-testid='quiz-menu'] > div:first-child {
+  gap: 18px;
+}
+[data-testid='quiz-menu'] button[aria-pressed] {
+  border-radius: 2px;
+  padding: 21px;
+  border: 1px solid #eacb8d70;
+  background: #0c293291;
+  box-shadow: none;
+}
+[data-testid='quiz-menu'] button[aria-pressed='true'] {
+  border-color: #e2bd74;
+  background: #e6bf6b1c;
+  box-shadow: inset 0 -2px #e9c782;
+}
+[data-testid='quiz-menu'] button[aria-pressed] > .font-medium {
+  font: 500 28px var(--ink-title);
+  color: #fff1d4;
+  letter-spacing: 0.07em;
+}
+[data-testid='quiz-menu'] button[aria-pressed='true'] > .font-medium:after {
+  content: '';
+  display: inline-block;
+  background: #ecc477;
+  border-radius: 50%;
+  margin-left: 14px;
+  width: 6px;
+  height: 6px;
+  vertical-align: middle;
+}
+[data-testid='quiz-menu'] button[aria-pressed]:hover {
+  background: #e0ca832a;
+}
+[data-testid='quiz-menu'] .text-ink-soft {
+  color: #e8e7d7;
+  line-height: 1.65;
+  text-shadow: 0 1px 3px #082024;
+}
+body [data-testid='quiz-start'] {
+  min-width: 170px;
+  background: #f7d79e;
+  color: #14342d;
+  box-shadow: none;
+  letter-spacing: 0.08em;
+  padding: 14px 24px;
+}
+body [data-testid='quiz-start']:hover {
+  background: #ffe9bd;
+}
+main > div:has(> [data-testid='quiz-playing'], > [data-testid='quiz-result']) > header {
+  padding-block: 18px;
+  margin-bottom: 16px;
+}
+body section:is([data-testid='quiz-playing'], [data-testid='quiz-result']) {
+  border-top: 2px solid #bf9154;
+  background: #fbf8eff7;
+  padding: 24px 32px;
+  box-shadow: 0 15px 56px #020f131a;
+}
+body section[data-testid='quiz-playing'] > div:first-child {
+  border-bottom: 1px solid #98703852;
+  padding-bottom: 14px;
+}
+[data-testid='quiz-playing'] > div:first-child > .font-medium {
+  font: 600 22px var(--ink-title);
+  color: #274945;
+}
+[data-testid='quiz-play'] {
+  outline: 1px solid #a8864966;
+  outline-offset: 6px;
+}
+[data-testid='quiz-playing'] .bird-name {
+  font: 600 18px var(--field-serif);
+}
+[data-testid='quiz-playing'] .bird-latin {
+  font-size: 15px;
+  font-weight: normal;
+}
+[data-testid='quiz-playing'] [data-testid^='quiz-option-'] img {
+  mix-blend-mode: multiply;
+  border-radius: 0;
+}
+[data-testid='quiz-playing'] [data-testid^='quiz-option-']:not([disabled]):hover {
+  background: #fff8e4;
+}
+[data-testid='quiz-feedback'] {
+  border-radius: 2px;
+  background: #f5f0de;
+}
+body [data-testid='quiz-next'] {
+  border-radius: 2px;
+}
+[data-testid='quiz-playing'],
+[data-testid='quiz-result'] {
+  animation: ink-page 0.28s var(--ease-paper) both;
+}
+@media (min-width: 1024px) {
+  main > div:has(> [data-testid='quiz-playing']) > header,
+  main > div:has(> [data-testid='quiz-result']) > header {
+    max-width: 72%;
+  }
+  section[data-testid='quiz-playing'] {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    column-gap: 32px;
+    row-gap: 16px;
+  }
+  section[data-testid='quiz-playing'] > div:first-child,
+  section[data-testid='quiz-playing'] > div:nth-child(2),
+  section[data-testid='quiz-playing'] [data-testid='quiz-feedback'] {
+    grid-column: 1/-1;
+    margin: 0;
+  }
+  section[data-testid='quiz-playing'] > div:has(> [data-testid='quiz-play']) {
+    justify-content: center;
+    border-right: 1px solid #b58d5060;
+    padding-right: 28px;
+    margin: 0;
+    gap: 28px;
+  }
+  section[data-testid='quiz-playing'] > div:has([data-testid^='quiz-option-']) {
+    align-self: center;
+    margin: 0;
+    min-width: 0;
+  }
+  section[data-testid='quiz-playing'] [data-testid^='quiz-option-'] {
+    min-height: 111px;
+    padding: 12px;
+  }
+  section[data-testid='quiz-playing'] [data-testid^='quiz-option-'] img {
+    width: 78px;
+    height: 78px;
+    mask-image: radial-gradient(ellipse 64% 67%, #000 66%, transparent 98%);
+  }
+  section[data-testid='quiz-playing'] .bird-latin {
+    display: block;
+    line-height: 1.25;
+    margin-top: 5px;
+  }
+}
+@media (max-width: 1023px) {
+  main > div:has(> [data-testid='quiz-menu']) {
+    padding-top: 10svh;
+    max-width: 93%;
+  }
+  main > div:has(> [data-testid='quiz-menu']) > header,
+  body section[data-testid='quiz-menu'] {
+    width: min(68%, 600px);
+  }
+  [data-testid='quiz-menu'] button[aria-pressed] {
+    padding: 15px;
+  }
+}
+@media (max-width: 680px) {
+  body:has(.nav-quiz[aria-current='page']):before {
+    background:
+      linear-gradient(#051e2844, #06262b08 24%, #08252ee5 57%, #062128 82%),
+      url(/ink/lake.png) 89% 0 / auto 56svh no-repeat,
+      #062128;
+  }
+  main > div:has(> [data-testid='quiz-menu']) {
+    padding-top: 24svh;
+    max-width: 95%;
+    padding-bottom: 44px;
+  }
+  main > div:has(> [data-testid='quiz-menu']) > header {
+    width: 100%;
+    margin-bottom: 20px;
+  }
+  main > div:has(> [data-testid='quiz-menu']) > header h1.hand {
+    font-size: 43px;
+    margin-bottom: 10px;
+  }
+  main > div:has(> [data-testid='quiz-menu']) > header > p {
+    font-size: 16px;
+    line-height: 1.75;
+  }
+  body section[data-testid='quiz-menu'] {
+    width: 100%;
+    padding: 0;
+  }
+  body section[data-testid='quiz-menu'] > div:first-child {
+    gap: 11px;
+  }
+  [data-testid='quiz-menu'] button[aria-pressed] {
+    padding: 12px 14px;
+    background: #0a2934bb;
+  }
+  [data-testid='quiz-menu'] button[aria-pressed] > .font-medium {
+    font-size: 22px;
+  }
+  body section:is([data-testid='quiz-playing'], [data-testid='quiz-result']) {
+    padding: 16px;
+  }
+  body [data-testid='quiz-playing'] [data-testid^='quiz-option-'] {
+    flex-direction: column;
+    gap: 5px;
+    text-align: center;
+    justify-content: flex-start;
+  }
+  body [data-testid='quiz-playing'] .bird-name {
+    font-size: 16px;
+  }
+  body [data-testid='quiz-playing'] .bird-latin {
+    display: block;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+  }
+  main > div:has(> [data-testid='quiz-playing'], > [data-testid='quiz-result']) > header {
+    padding: 16px;
+    background: #07242b9c;
+  }
+}
+/* 识别取景框、名录与书签。 */
+.identify-grid:not(.sound-grid) > section:first-child > div:first-child {
+  position: relative;
+  overflow: hidden;
+}
+.identify-grid:not(.sound-grid) > section:first-child > div:first-child:before {
+  content: '';
+  position: absolute;
+  inset: 12px;
+  pointer-events: none;
+  --corner: linear-gradient(#9a7345, #9a7345);
+  background:
+    var(--corner) left top/20px 1px,
+    var(--corner) left top/1px 20px,
+    var(--corner) right top/20px 1px,
+    var(--corner) right top/1px 20px,
+    var(--corner) left bottom/20px 1px,
+    var(--corner) left bottom/1px 20px,
+    var(--corner) right bottom/20px 1px,
+    var(--corner) right bottom/1px 20px;
+  background-repeat: no-repeat;
+}
+body .photo-intro .field-kicker {
+  letter-spacing: 0.25em;
+}
+body .photo-intro h2.hand {
+  font-size: clamp(32px, 3.35vw, 54px);
+}
+body .photo-intro a {
+  padding: 5px 3px;
+  border-bottom: 1px solid #85623950;
+}
+body .photo-intro a:hover {
+  border-bottom-color: var(--cinnabar);
+}
+body .identify-grid:not(.sound-grid) > section:first-child button:has(img) {
+  border-radius: 2px;
+  overflow: hidden;
+}
+body .identify-grid:not(.sound-grid) > section:first-child button:has(img) img {
+  transition: transform 0.42s var(--ease-paper);
+}
+body .identify-grid:not(.sound-grid) > section:first-child button:hover img {
+  transform: scale(1.06);
+}
+body .nav-link.nav-endangered[aria-current='page'] {
+  color: #963922;
+}
+main > div:has(section[id^='iucn-']) > header {
+  position: relative;
+  max-width: none;
+  isolation: isolate;
+  padding: 30px 0 36px;
+}
+main > div:has(section[id^='iucn-']) > header p {
+  max-width: min(70%, 800px);
+  line-height: 1.75;
+}
+main > div:has(section[id^='iucn-']) > header p:last-child {
+  font-size: 14px;
+  color: #546059;
+}
+main > div:has(section[id^='iucn-']) > header:before {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  inset-block: -20px;
+  width: 47%;
+  background: url(/ink/dawn.png) right 45% / cover;
+  mask-image:
+    linear-gradient(90deg, transparent 4%, #000 53%, #000 91%, transparent),
+    linear-gradient(transparent, #000 14%, #000 82%, transparent);
+  mask-composite: intersect;
+  opacity: 0.92;
+}
+main > div:has(section[id^='iucn-']) > section:first-of-type {
+  gap: 30px;
+}
+main > div:has(section[id^='iucn-']) > section:first-of-type > .paper-card {
+  border: 0;
+  border-top: 1px solid #956b40;
+  background: #fbf9f2b0;
+  padding: 21px;
+}
+main > div:has(section[id^='iucn-']) > section:first-of-type .hand {
+  color: var(--cinnabar);
+  font:
+    italic 47px Georgia,
+    serif;
+}
+main > div:has(section[id^='iucn-']) > section:first-of-type :is(a, div.rounded-full) {
+  border-radius: 1px;
+}
+main > div:has(section[id^='iucn-']) > section:first-of-type h2 {
+  font: 600 19px var(--field-serif);
+}
+main section[id^='iucn-'] {
+  scroll-margin-top: 94px;
+}
+main section[id^='iucn-'] h2 {
+  font-size: 28px;
+}
+body .gallery-entry .watercolour-grid:has(img) {
+  border-bottom-color: transparent;
+}
+body .gallery-entry > .field-link {
+  border-radius: 1px;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+body .gallery-entry > .field-link:hover {
+  background: #eee8d8;
+}
+body .gallery-entry > button[aria-label] {
+  background: #fffdf5c4;
+  color: #714430;
+  border-radius: 50%;
+  box-shadow: none;
+}
+body [data-testid='favorites-empty'] {
+  background: #fefbf4b8;
+}
+body .chat-layout:not(.chat-embedded) section {
+  background: #fffcf2db;
+  border: 0;
+  border-top: 1px solid #b59963;
+}
+.chat-layout:not(.chat-embedded) button.group {
+  border-radius: 1px;
+  padding: 15px;
+  border: 1px solid #b4a2745e;
+  box-shadow: none;
+}
+.chat-layout:not(.chat-embedded) button.group > span:first-child {
+  border-radius: 50%;
+  background: #dceae0;
+}
+.chat-layout:not(.chat-embedded) button.group:hover > span:first-child {
+  background: #1f5044;
+}
+.chat-layout:not(.chat-embedded) button.group .font-medium {
+  font: 600 18px var(--field-serif);
+}
+.chat-layout:not(.chat-embedded) button.group .text-xs {
+  font-size: 13px;
+}
+.chat-layout:not(.chat-embedded) aside .paper-card {
+  background: #fcf8ebe6;
+  border-radius: 2px;
+}
+.chat-layout:not(.chat-embedded) form :is(textarea, button) {
+  border-radius: 2px;
+}
+body .chat-layout .justify-end > p {
+  border-radius: 8px 8px 1px 8px;
+}
+body .chat-embedded .justify-end > p {
+  max-width: 95%;
+}
+body .chat-embedded .comparison-track {
+  font-variant-numeric: tabular-nums;
+}
+body .site-foot a {
+  text-decoration-thickness: 1px;
+}
+@media (max-width: 780px) {
+  .natural-page .profile-links {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .natural-page .profile-links > span[aria-label^='IUCN'] {
+    position: absolute;
+    top: 8px;
+    right: 0;
+  }
+  .natural-page .profile-links > .field-link {
+    grid-column: 1/-1;
+    grid-row: 3;
+  }
+  .natural-page .profile-links button,
+  .natural-page .profile-links a {
+    justify-content: center;
+    min-height: 39px;
+    font-size: 14px;
+  }
+  .natural-page > header h1 {
+    padding-right: 56px;
+  }
+  .natural-page .profile-art figcaption {
+    font-size: 12px;
+    line-height: 1.6;
+    padding: 4px 2px;
+    letter-spacing: 0;
+  }
+  .natural-page .species-spread {
+    margin-top: 3px;
+  }
+  .natural-page .profile-art img {
+    width: min(89%, 305px);
+  }
+  main > div:has(section[id^='iucn-']) > header {
+    padding: 12px 0 22px;
+  }
+  main > div:has(section[id^='iucn-']) > header p {
+    max-width: 100%;
+    font-size: 14px;
+  }
+  main > div:has(section[id^='iucn-']) > header:before {
+    height: 104px;
+    top: -15px;
+    opacity: 0.38;
+  }
+  main > div:has(section[id^='iucn-']) > section:first-of-type {
+    gap: 12px;
+  }
+}
+@media (max-height: 900px) {
+  .chat-embedded form {
+    margin-top: 10px;
+    padding-top: 8px;
+  }
+  .chat-embedded .call-comparison {
+    padding: 10px 12px;
+    margin-top: 8px;
+  }
+  .chat-embedded .watercolour-compact {
+    padding: 6px 3px;
+  }
+  .chat-embedded .comparison-track {
+    margin: 2px 0;
+  }
+}
+@media (max-width: 640px) {
+  .ask-inner > header {
+    padding: 11px 16px;
+    display: flex;
+    align-items: center;
+  }
+  .ask-inner > header > div {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0 14px;
+  }
+  .ask-inner > header .hand {
+    font-size: 23px;
+    margin: 0;
+  }
+  .ask-inner > header .bird-name {
+    font-size: 14px;
+  }
+  .ask-inner > header .bird-latin {
+    font-size: 13px;
+  }
+  .chat-embedded > section > div:first-child > div {
+    margin-bottom: 10px;
+  }
+  .ask-inner .chat-embedded form textarea {
+    font-size: 16px;
+    line-height: 1.45;
+  }
+  body .chat-embedded .justify-end > p {
+    padding: 8px 12px;
+  }
+  .ask-inner .chat-embedded form button {
+    min-width: 52px;
+  }
+  .chat-embedded .comparison-track {
+    gap: 7px;
+  }
+  .chat-embedded .watercolour-compact > img {
+    width: 42px;
+    height: 42px;
+  }
+  .hero-window .hero-type:not([aria-hidden]) {
+    opacity: 1 !important;
+  }
+  .is-night .hero-window .hero-type:not([aria-hidden]) {
+    opacity: 0 !important;
+  }
+}
+html[lang='en'] .site-nav .nav-pages {
+  gap: clamp(12px, 1.6vw, 25px);
+}
+html[lang='en'] .natural-page > header h1.hand {
+  font-family: Georgia, serif;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  font-size: clamp(34px, 3.6vw, 53px);
+}
+html[lang='en'] .natural-page > header h1 i {
+  display: block;
+  margin-top: 3px;
+  font-size: clamp(18px, 1.55vw, 24px);
+}
+html[lang='en'] .hero-window .day-brand {
+  letter-spacing: 0;
+}
+@media (max-width: 780px) {
+  html[lang='en'] .natural-page > header h1.hand {
+    font-size: 30px;
+    padding: 0 115px 0 0;
+  }
+  html[lang='en'] .natural-page .profile-links button,
+  html[lang='en'] .natural-page .profile-links a {
+    font-size: 13px;
+  }
+}
+@media (max-width: 360px) {
+  .site-nav .brand-lock {
+    gap: 6px;
+  }
+  .site-nav .nav-tools {
+    gap: 4px;
+  }
+  .site-nav .nav-shell {
+    gap: 6px;
+  }
+}

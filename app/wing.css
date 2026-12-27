@@ -1,0 +1,68 @@
+/* 晨景只保留一个画面层；窄屏单独留出完整的翅尖和标题空间。 */
+body[data-edition='avian-wing'] .hero-frame .hero-window{position:relative;isolation:isolate}
+body[data-edition='avian-wing'] .hero-window .hero-light {background:#f6e3c9 var(--paper-noise);overflow:hidden;--sheet:url(/ink/dawn.webp)}
+.flight-art{position:absolute;top:0;right:0;width:100%;height:100%;background:linear-gradient(90deg,#fff8e84a 0,transparent 55%),var(--sheet) no-repeat right 46%/cover}
+@media(min-aspect-ratio:19/10) and (min-width:781px){
+ .flight-art{width:177.09svh;mask-image:linear-gradient(90deg,transparent,#000 21%)}
+}
+@media(max-aspect-ratio:17/10) and (min-width:781px){
+ .flight-art{background-size:100% 100%,100% auto;background-position:center,right 45%;mask-image:linear-gradient(transparent 0%,#000 max(5%,calc(45% - 24vw)),#000 min(91%,calc(45% + 24vw)),transparent 100%)}
+}
+@media(min-width:781px) and (min-aspect-ratio:17/10){
+ .flight-art{top:clamp(28px,calc(91px - 5.2svh),60px);background-position:center,right top;mask-image:linear-gradient(transparent,#000 4.8%)}
+}
+@media(min-width:781px) and (min-aspect-ratio:19/10){
+ .flight-art{mask-image:linear-gradient(90deg,transparent,#000 20%),linear-gradient(transparent,#000 4.8%);mask-composite:intersect}
+}
+@media(max-aspect-ratio:1/1),(max-width:780px){
+ .hero-window .hero-light:after{pointer-events:none}
+ body[data-edition='avian-wing'] .hero-window .hero-light{background:#f7e8d4 var(--paper-noise)}
+ .flight-art{top:62px;right:0;width:100%;height:min(39svh,85vw);background:var(--sheet) no-repeat 99% center/auto 100%;mask-image:linear-gradient(0deg,transparent 0%,#000 14%,#000 95%,transparent)}
+ .hero-window .hero-hint{display:none}
+ .hero-frame .hero-window .day-entry{gap:min(1.9svh,20px)}
+}
+body[data-edition='avian-wing'] .hero-frame .hero-window .hero-light::before{content:none!important;display:none!important}
+@media(min-width:521px) and (max-aspect-ratio:1/1){
+ .flight-art{width:min(100%,70.4svh);height:min(40svh,70vw);right:0;top:61px;left:50%;translate:-50%;background-position:100% top;mask-image:linear-gradient(0deg,transparent,#000 18%,#000 95%,transparent),linear-gradient(90deg,transparent,#000 19%,#000 98%,transparent);mask-composite:intersect}
+}
+@media(min-width:521px) and (min-aspect-ratio:7/10) and (max-aspect-ratio:1/1){
+ .flight-art{width:100%;left:0;translate:none;height:min(56.47vw,47svh);background-size:100% auto;background-position:100% 0;mask-image:linear-gradient(0deg,transparent,#000 11%,#000 96%,transparent)}
+ body[data-edition='avian-wing'] .hero-window{--t-top:min(53svh,calc(66px + 56.47vw))}
+ .hero-frame .hero-window>.hero-type{top:var(--t-top)}
+ .hero-frame .hero-window .day-entry{top:calc(var(--t-top) + var(--title-size) + 5svh)}
+}
+@media(max-height:759px) and (max-width:780px) and (orientation:portrait){
+ body[data-edition='avian-wing'] .hero-frame .hero-window{--compact:max(580px,100svh);height:var(--compact);min-height:0;--title-size:clamp(68px,11.6svh,90px)}
+ .flight-art{height:min(calc(var(--compact) * .365),81vw);top:56px;mask-image:linear-gradient(0deg,transparent,#000 22%,#000 95%,transparent)}
+ .hero-frame .hero-window>.hero-type{top:calc(var(--compact)*.444)}
+ .hero-frame .hero-window .day-entry{top:calc(var(--compact)*.444 + var(--title-size) + 30px);gap:clamp(10px,1.8svh,15px)}
+}
+@media(min-width:561px) and (max-height:565px) and (min-aspect-ratio:3/2){
+ body[data-edition='avian-wing'] .hero-frame .hero-window{height:max(350px,100svh);min-height:0;--title-size:min(11.8vw,18svh)}
+ .hero-window .hero-light .flight-art{width:min(100%,177svh);height:100%;right:0;top:54px;left:auto;translate:none;background:var(--sheet) right top/100% auto no-repeat;mask-image:linear-gradient(90deg,transparent,#000 21%),linear-gradient(transparent,#000 4.5%);mask-composite:intersect}
+ .hero-frame .hero-window>.hero-type{width:40%;left:1%;top:92px}
+ .hero-frame .hero-window .day-entry{width:40%;left:1%;top:calc(122px + var(--title-size));gap:11px}
+ .day-brand{font-size:16px;letter-spacing:.08em}.day-links{gap:7px}
+ .hero-frame .hero-window .day-links :is(.field-action,.day-preview){min-height:41px;font-size:13px;white-space:nowrap;padding:8px 10px;gap:4px}
+}
+@media(min-width:561px) and (max-width:720px) and (max-height:565px) and (orientation:landscape){
+ .hero-frame .hero-window .day-links svg{display:none}
+}
+@media (max-width: 760px) {
+ body[data-edition='avian-wing'] .hero-window .hero-light {--sheet:url(/ink/dawn-mobile.webp)}
+}
+@media(prefers-reduced-motion:reduce){
+ .hero-window .flight-art,.hero-window .hero-light{animation:none!important;transform:none!important;filter:none!important}
+}
+
+.evidence-pair{border-inline-start:3px solid var(--color-teal);background:linear-gradient(120deg,#e8f2e9aa,#fff8e9b0)}
+.evidence-pair h3,.sound-scope legend{font-weight:650;color:var(--color-teal)}
+.evidence-pair dl,.sound-scope .options{display:flex;flex-wrap:wrap;gap:10px 24px;margin:.55rem 0}
+.evidence-pair dl>div{flex:1 1 9rem}
+.evidence-pair dt,.evidence-pair small{font-size:12px;color:var(--color-ink-soft)}
+.evidence-pair dd{font-size:16px}
+.evidence-pair a{display:inline-flex;margin-top:8px}
+.sound-caution{border-inline-start:3px solid #ab642c;background:#fef3de;color:#79441e;line-height:1.75}
+.sound-scope input{accent-color:var(--color-teal);margin-right:6px}
+.sound-scope label{cursor:pointer;padding:.25rem 0}
+.sound-scope p{line-height:1.7}

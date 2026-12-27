@@ -1,0 +1,245 @@
+# 羽迹 AvianAtlas 物种清单（IOC 分类，中文名参照《中国鸟类分类与分布名录》）
+# 字段：拉丁名|中文名|英文名|生物地理界|是否迁徙|体长cm|栖息地|食性|标记(F=著名濒危重点)
+# 生物地理界：PA 古北界 NA 新北界 NT 新热带界 AT 非洲热带界 IM 印度-马来界 AU 澳大拉西亚界 OC 大洋洲界 AN 南极界
+Passer montanus|麻雀|Eurasian Tree Sparrow|PA,IM|0|14|urban,farmland|seeds,insects|
+Passer domesticus|家麻雀|House Sparrow|PA,IM,AT,NA,NT,AU|0|16|urban,farmland|seeds,insects|
+Hirundo rustica|家燕|Barn Swallow|PA,NA,NT,AT,IM,AU|1|18|farmland,urban,wetland|insects|
+Pica serica|喜鹊|Oriental Magpie|PA,IM|0|45|farmland,urban,forest|omnivore|
+Pica pica|欧亚喜鹊|Eurasian Magpie|PA|0|45|farmland,urban|omnivore|
+Corvus corax|渡鸦|Northern Raven|PA,NA|0|64|mountain,tundra,forest|omnivore|
+Corvus macrorhynchos|大嘴乌鸦|Large-billed Crow|PA,IM|0|50|forest,urban|omnivore|
+Corvus corone|小嘴乌鸦|Carrion Crow|PA|0|48|farmland,urban|omnivore|
+Corvus brachyrhynchos|短嘴鸦|American Crow|NA|0|45|farmland,urban|omnivore|
+Turdus merula|欧亚乌鸫|Common Blackbird|PA,AU|0|25|forest,urban|invertebrates,fruit|
+Turdus mandarinus|乌鸫|Chinese Blackbird|PA,IM|0|28|urban,forest|invertebrates,fruit|
+Turdus migratorius|旅鸫|American Robin|NA|1|25|forest,urban|invertebrates,fruit|
+Erithacus rubecula|欧亚鸲|European Robin|PA|0|14|forest,urban|insects|
+Parus major|大山雀|Great Tit|PA|0|14|forest,urban|insects,seeds|
+Parus minor|远东山雀|Japanese Tit|PA,IM|0|13|forest,urban|insects,seeds|
+Cyanistes caeruleus|青山雀|Eurasian Blue Tit|PA|0|12|forest,urban|insects|
+Pycnonotus sinensis|白头鹎|Light-vented Bulbul|IM,PA|0|19|urban,shrub|fruit,insects|
+Pycnonotus jocosus|红耳鹎|Red-whiskered Bulbul|IM|0|20|urban,shrub|fruit,insects|
+Acridotheres tristis|家八哥|Common Myna|IM,AU,AT|0|24|urban,farmland|omnivore|
+Acridotheres cristatellus|八哥|Crested Myna|IM|0|26|urban,farmland|omnivore|
+Sturnus vulgaris|紫翅椋鸟|Common Starling|PA,NA,AU|1|21|farmland,urban|omnivore|
+Spodiopsar cineraceus|灰椋鸟|White-cheeked Starling|PA|1|24|farmland|omnivore|
+Motacilla alba|白鹡鸰|White Wagtail|PA,IM,AT|1|19|wetland,urban|insects|
+Lanius cristatus|红尾伯劳|Brown Shrike|PA,IM|1|19|shrub,farmland|insects,vertebrates|
+Lanius schach|棕背伯劳|Long-tailed Shrike|IM,PA|0|25|shrub,farmland|insects,vertebrates|
+Dicrurus macrocercus|黑卷尾|Black Drongo|IM,PA|1|28|farmland|insects|
+Oriolus chinensis|黑枕黄鹂|Black-naped Oriole|IM,PA|1|26|forest|insects,fruit|
+Zosterops simplex|暗绿绣眼鸟|Swinhoe's White-eye|IM,PA|0|11|forest,urban|nectar,insects|
+Garrulax canorus|画眉|Chinese Hwamei|IM|0|23|shrub,forest|insects,fruit|
+Leiothrix lutea|红嘴相思鸟|Red-billed Leiothrix|IM|0|15|forest|insects,fruit|
+Copsychus saularis|鹊鸲|Oriental Magpie-Robin|IM|0|20|urban,forest|insects|
+Phoenicurus auroreus|北红尾鸲|Daurian Redstart|PA,IM|1|15|forest,urban|insects|
+Luscinia megarhynchos|新疆歌鸲|Common Nightingale|PA,AT|1|16|forest,shrub|insects|
+Alauda arvensis|云雀|Eurasian Skylark|PA|1|18|grassland,farmland|seeds,insects|
+Fringilla coelebs|苍头燕雀|Common Chaffinch|PA|0|15|forest,urban|seeds,insects|
+Carduelis carduelis|红额金翅雀|European Goldfinch|PA|0|13|farmland,urban|seeds|
+Chloris sinica|金翅雀|Grey-capped Greenfinch|PA,IM|0|14|farmland,urban|seeds|
+Emberiza elegans|黄喉鹀|Yellow-throated Bunting|PA|1|15|forest,shrub|seeds,insects|
+Cardinalis cardinalis|北美红雀|Northern Cardinal|NA|0|22|forest,urban|seeds,fruit|
+Cyanocitta cristata|冠蓝鸦|Blue Jay|NA|0|28|forest,urban|omnivore|
+Garrulus glandarius|松鸦|Eurasian Jay|PA,IM|0|34|forest|omnivore|
+Urocissa erythroryncha|红嘴蓝鹊|Red-billed Blue Magpie|IM,PA|0|65|forest|omnivore|
+Cyanopica cyanus|灰喜鹊|Azure-winged Magpie|PA|0|35|forest,urban|omnivore|
+Bombycilla garrulus|太平鸟|Bohemian Waxwing|PA,NA|1|19|forest|fruit|
+Sitta europaea|普通䴓|Eurasian Nuthatch|PA|0|14|forest|insects,seeds|
+Troglodytes troglodytes|鹪鹩|Eurasian Wren|PA|0|10|forest|insects|
+Poecile atricapillus|黑顶山雀|Black-capped Chickadee|NA|0|13|forest|insects,seeds|
+Sylvia atricapilla|黑顶林莺|Eurasian Blackcap|PA,AT|1|14|forest,shrub|insects,fruit|
+Phylloscopus collybita|叽喳柳莺|Common Chiffchaff|PA,AT|1|11|forest,shrub|insects|
+Prunella modularis|林岩鹨|Dunnock|PA|0|14|shrub,urban|insects,seeds|
+Aegithalos caudatus|银喉长尾山雀|Long-tailed Tit|PA|0|14|forest,shrub|insects|
+Regulus regulus|戴菊|Goldcrest|PA|0|9|forest|insects|
+Mimus polyglottos|小嘲鸫|Northern Mockingbird|NA,NT|0|25|urban,shrub|insects,fruit|
+Agelaius phoeniceus|红翅黑鹂|Red-winged Blackbird|NA,NT|1|22|wetland,farmland|seeds,insects|
+Melospiza melodia|歌带鹀|Song Sparrow|NA|1|15|shrub,wetland|seeds,insects|
+Junco hyemalis|灰蓝灯草鹀|Dark-eyed Junco|NA|1|15|forest|seeds,insects|
+Setophaga petechia|黄林莺|American Yellow Warbler|NA,NT|1|12|shrub,wetland|insects|
+Spinus tristis|北美金翅雀|American Goldfinch|NA|1|12|farmland,shrub|seeds|
+Haemorhous mexicanus|家朱雀|House Finch|NA|0|14|urban,desert|seeds|
+Sialia sialis|东蓝鸲|Eastern Bluebird|NA,NT|1|18|farmland,grassland|insects,fruit|
+Tachycineta bicolor|双色树燕|Tree Swallow|NA,NT|1|13|wetland,farmland|insects|
+Ploceus cucullatus|黑头织雀|Village Weaver|AT|0|16|savanna,farmland|seeds,insects|
+Lamprotornis superbus|栗头丽椋鸟|Superb Starling|AT|0|18|savanna|insects,fruit|
+Menura novaehollandiae|华丽琴鸟|Superb Lyrebird|AU|0|90|forest|invertebrates|
+Malurus cyaneus|华丽细尾鹩莺|Superb Fairywren|AU|0|14|shrub,urban|insects|
+Gymnorhina tibicen|黑背钟鹊|Australian Magpie|AU|0|40|grassland,urban|invertebrates|
+Pitangus sulphuratus|大食蝇霸鹟|Great Kiskadee|NT,NA|0|23|urban,river|insects,fish|
+Paradisaea raggiana|新几内亚极乐鸟|Raggiana Bird-of-paradise|AU|0|34|forest|fruit,insects|
+Taeniopygia guttata|斑胸草雀|Zebra Finch|AU|0|10|grassland,desert|seeds|
+Lonchura punctulata|斑文鸟|Scaly-breasted Munia|IM,PA|0|11|farmland,grassland|seeds|
+Cinnyris jugularis|黄腹花蜜鸟|Olive-backed Sunbird|IM,AU|0|11|forest,urban|nectar,insects|
+Pericrocotus speciosus|赤红山椒鸟|Scarlet Minivet|IM|0|20|forest|insects|
+Terpsiphone incei|寿带|Amur Paradise Flycatcher|PA,IM|1|22|forest|insects|
+Ficedula zanthopygia|白眉姬鹟|Yellow-rumped Flycatcher|PA,IM|1|13|forest|insects|
+Cinclus cinclus|河乌|White-throated Dipper|PA|0|18|river,mountain|invertebrates|
+Anthus hodgsoni|树鹨|Olive-backed Pipit|PA,IM|1|15|forest,grassland|insects,seeds|
+Eophona migratoria|黑尾蜡嘴雀|Chinese Grosbeak|PA|1|17|forest,urban|seeds|
+Anas platyrhynchos|绿头鸭|Mallard|PA,NA,IM|1|58|wetland,urban|plants,invertebrates|
+Aix galericulata|鸳鸯|Mandarin Duck|PA|1|45|river,forest|plants,seeds|
+Aix sponsa|林鸳鸯|Wood Duck|NA|1|50|wetland,forest|seeds,plants|
+Anser anser|灰雁|Greylag Goose|PA,IM|1|82|wetland,farmland|plants|
+Anser cygnoides|鸿雁|Swan Goose|PA|1|90|wetland,grassland|plants|
+Branta canadensis|加拿大黑雁|Canada Goose|NA,PA|1|100|wetland,urban|plants|
+Cygnus olor|疣鼻天鹅|Mute Swan|PA,NA|1|150|wetland,lake|plants|
+Cygnus cygnus|大天鹅|Whooper Swan|PA|1|150|lake,wetland|plants|
+Cygnus atratus|黑天鹅|Black Swan|AU|0|130|lake,wetland|plants|
+Anas crecca|绿翅鸭|Eurasian Teal|PA,IM|1|36|wetland|seeds,invertebrates|
+Mareca penelope|赤颈鸭|Eurasian Wigeon|PA,IM|1|48|wetland,coast|plants|
+Spatula clypeata|琵嘴鸭|Northern Shoveler|PA,NA,IM|1|48|wetland|invertebrates|
+Aythya fuligula|凤头潜鸭|Tufted Duck|PA,IM|1|43|lake|invertebrates|
+Mergus merganser|普通秋沙鸭|Common Merganser|PA,NA|1|62|river,lake|fish|
+Tadorna ferruginea|赤麻鸭|Ruddy Shelduck|PA,IM|1|64|wetland,grassland|plants,invertebrates|
+Somateria mollissima|欧绒鸭|Common Eider|PA,NA|1|60|coast,ocean|invertebrates|
+Ardea cinerea|苍鹭|Grey Heron|PA,IM,AT|1|95|wetland,river|fish|
+Ardea alba|大白鹭|Great Egret|PA,NA,NT,AT,IM,AU|1|95|wetland|fish|
+Egretta garzetta|白鹭|Little Egret|PA,AT,IM,AU|1|60|wetland,farmland|fish,invertebrates|
+Bubulcus ibis|牛背鹭|Western Cattle Egret|PA,AT,NA,NT|1|50|farmland,grassland|insects|
+Nycticorax nycticorax|夜鹭|Black-crowned Night Heron|PA,NA,NT,AT,IM|1|61|wetland,urban|fish|
+Ardea herodias|大蓝鹭|Great Blue Heron|NA,NT|1|120|wetland,coast|fish|
+Ciconia ciconia|白鹳|White Stork|PA,AT|1|105|wetland,farmland|vertebrates,invertebrates|
+Threskiornis aethiopicus|埃及圣鹮|African Sacred Ibis|AT|0|75|wetland,farmland|invertebrates|
+Platalea leucorodia|白琵鹭|Eurasian Spoonbill|PA,AT,IM|1|85|wetland|fish,invertebrates|
+Eudocimus ruber|美洲红鹮|Scarlet Ibis|NT|0|60|wetland,coast|invertebrates|
+Phoenicopterus roseus|大红鹳|Greater Flamingo|PA,AT,IM|1|130|wetland,coast|invertebrates|
+Pelecanus onocrotalus|白鹈鹕|Great White Pelican|PA,AT,IM|1|160|lake,wetland|fish|
+Phalacrocorax carbo|普通鸬鹚|Great Cormorant|PA,AT,IM,AU,NA|1|85|lake,coast|fish|
+Podiceps cristatus|凤头䴙䴘|Great Crested Grebe|PA,AT,AU|1|50|lake|fish|
+Tachybaptus ruficollis|小䴙䴘|Little Grebe|PA,AT,IM|0|27|lake,wetland|fish,invertebrates|
+Fulica atra|白骨顶|Eurasian Coot|PA,IM,AU|1|38|lake,wetland|plants,invertebrates|
+Gallinula chloropus|黑水鸡|Common Moorhen|PA,AT,IM|0|33|wetland,urban|plants,invertebrates|
+Porphyrio porphyrio|西紫水鸡|Western Swamphen|PA,AT|0|45|wetland|plants|
+Grus grus|灰鹤|Common Crane|PA,IM|1|115|wetland,farmland|plants,seeds|
+Antigone canadensis|沙丘鹤|Sandhill Crane|NA,PA|1|110|wetland,grassland|plants,invertebrates|
+Grus virgo|蓑羽鹤|Demoiselle Crane|PA,IM|1|90|grassland,wetland|seeds,insects|
+Charadrius dubius|金眶鸻|Little Ringed Plover|PA,IM,AT|1|16|river,wetland,coast|invertebrates|
+Pluvialis fulva|金斑鸻|Pacific Golden Plover|PA,IM,AU,OC,NA|1|25|tundra,coast,wetland|invertebrates|
+Numenius arquata|白腰杓鹬|Eurasian Curlew|PA,IM,AT|1|55|coast,wetland,grassland|invertebrates|
+Tringa totanus|红脚鹬|Common Redshank|PA,IM,AT|1|28|coast,wetland|invertebrates|
+Calidris alpina|黑腹滨鹬|Dunlin|PA,NA,IM,AT|1|19|tundra,coast,wetland|invertebrates|
+Limosa lapponica|斑尾塍鹬|Bar-tailed Godwit|PA,NA,IM,AU,OC,AT|1|39|tundra,coast|invertebrates|
+Himantopus himantopus|黑翅长脚鹬|Black-winged Stilt|PA,IM,AT,AU|1|37|wetland,lake|invertebrates|
+Vanellus vanellus|凤头麦鸡|Northern Lapwing|PA,IM|1|30|farmland,grassland,wetland|invertebrates|
+Larus argentatus|银鸥|European Herring Gull|PA,NA|1|60|coast,urban|omnivore|
+Chroicocephalus ridibundus|红嘴鸥|Black-headed Gull|PA,IM|1|38|lake,coast,urban|omnivore|
+Sterna paradisaea|北极燕鸥|Arctic Tern|PA,NA,AN,AT,NT,AU|1|34|tundra,ocean,coast|fish|
+Sterna hirundo|普通燕鸥|Common Tern|PA,NA,NT,AT,IM,AU|1|33|coast,lake,river|fish|
+Buteo buteo|普通鵟|Common Buzzard|PA,AT|1|54|forest,farmland|vertebrates|
+Buteo jamaicensis|红尾鵟|Red-tailed Hawk|NA,NT|0|53|grassland,forest,desert|vertebrates|
+Accipiter nisus|雀鹰|Eurasian Sparrowhawk|PA,IM|1|33|forest,urban|vertebrates|
+Falco peregrinus|游隼|Peregrine Falcon|PA,NA,NT,AT,IM,AU,OC|1|42|mountain,coast,urban|vertebrates|
+Falco tinnunculus|红隼|Common Kestrel|PA,AT,IM|1|34|farmland,grassland,urban|vertebrates|
+Haliaeetus leucocephalus|白头海雕|Bald Eagle|NA|1|85|lake,river,coast|fish,vertebrates|
+Aquila chrysaetos|金雕|Golden Eagle|PA,NA|0|85|mountain,grassland|vertebrates|
+Milvus migrans|黑鸢|Black Kite|PA,AT,IM,AU|1|58|urban,river,farmland|omnivore|
+Pandion haliaetus|鹗|Osprey|PA,NA,NT,AT,IM,AU|1|57|lake,river,coast|fish|
+Gyps fulvus|兀鹫|Griffon Vulture|PA,AT|0|100|mountain,grassland|vertebrates|
+Bubo bubo|雕鸮|Eurasian Eagle-Owl|PA,IM|0|68|mountain,forest|vertebrates|
+Tyto alba|仓鸮|Western Barn Owl|PA,AT,IM|0|34|farmland,grassland|vertebrates|
+Athene noctua|纵纹腹小鸮|Little Owl|PA|0|22|farmland,grassland,desert|insects,vertebrates|
+Bubo scandiacus|雪鸮|Snowy Owl|PA,NA|1|60|tundra|vertebrates|
+Strix aluco|灰林鸮|Tawny Owl|PA|0|39|forest,urban|vertebrates|
+Columba livia|原鸽|Rock Dove|PA,AT,IM,NA,NT,AU|0|33|urban,mountain|seeds|
+Streptopelia chinensis|珠颈斑鸠|Spotted Dove|IM,PA,AU|0|30|urban,farmland|seeds|
+Streptopelia decaocto|灰斑鸠|Eurasian Collared Dove|PA,IM,NA|0|32|urban,farmland|seeds|
+Zenaida macroura|哀鸽|Mourning Dove|NA,NT|1|30|farmland,urban,grassland|seeds|
+Cuculus canorus|大杜鹃|Common Cuckoo|PA,AT,IM|1|33|forest,wetland,shrub|insects|
+Apus apus|普通雨燕|Common Swift|PA,AT|1|17|urban,mountain|insects|
+Alcedo atthis|普通翠鸟|Common Kingfisher|PA,IM,AT|0|16|river,lake|fish|
+Dacelo novaeguineae|笑翠鸟|Laughing Kookaburra|AU|0|43|forest,urban|vertebrates,invertebrates|
+Upupa epops|戴胜|Eurasian Hoopoe|PA,AT,IM|1|28|farmland,grassland|insects|
+Merops apiaster|黄喉蜂虎|European Bee-eater|PA,AT|1|28|grassland,farmland|insects|
+Coracias garrulus|蓝胸佛法僧|European Roller|PA,AT|1|31|grassland,farmland|insects|
+Dendrocopos major|大斑啄木鸟|Great Spotted Woodpecker|PA|0|23|forest,urban|insects,seeds|
+Dryocopus martius|黑啄木鸟|Black Woodpecker|PA|0|46|forest|insects|
+Picus canus|灰头绿啄木鸟|Grey-headed Woodpecker|PA,IM|0|27|forest|insects|
+Colaptes auratus|北扑翅䴕|Northern Flicker|NA,NT|1|31|forest,urban|insects|
+Phasianus colchicus|环颈雉|Common Pheasant|PA,NA,AU|0|70|farmland,grassland,shrub|omnivore|
+Gallus gallus|红原鸡|Red Junglefowl|IM|0|60|forest,shrub|omnivore|
+Pavo cristatus|蓝孔雀|Indian Peafowl|IM|0|200|forest,farmland|omnivore|
+Meleagris gallopavo|野火鸡|Wild Turkey|NA|0|110|forest,grassland|omnivore|
+Lagopus muta|岩雷鸟|Rock Ptarmigan|PA,NA|0|36|tundra,mountain|plants|
+Aptenodytes forsteri|帝企鹅|Emperor Penguin|AN|0|115|ocean,coast|fish|
+Aptenodytes patagonicus|王企鹅|King Penguin|AN,AT,NT|0|94|ocean,coast|fish|
+Pygoscelis adeliae|阿德利企鹅|Adelie Penguin|AN|1|71|ocean,coast|invertebrates,fish|
+Spheniscus magellanicus|麦哲伦企鹅|Magellanic Penguin|NT|1|70|ocean,coast|fish|
+Diomedea exulans|漂泊信天翁|Wandering Albatross|AN,AU,NT,AT|1|115|ocean|fish|
+Fratercula arctica|北极海鹦|Atlantic Puffin|PA,NA|1|30|ocean,coast|fish|
+Morus bassanus|北鲣鸟|Northern Gannet|PA,NA|1|95|ocean,coast|fish|
+Fregata magnificens|丽色军舰鸟|Magnificent Frigatebird|NT,NA,AT|0|100|ocean,coast|fish|
+Melopsittacus undulatus|虎皮鹦鹉|Budgerigar|AU|0|18|grassland,desert|seeds|
+Cacatua galerita|葵花凤头鹦鹉|Sulphur-crested Cockatoo|AU|0|48|forest,urban|seeds,fruit|
+Ara macao|绯红金刚鹦鹉|Scarlet Macaw|NT|0|84|forest|fruit,seeds|
+Trichoglossus moluccanus|彩虹鹦鹉|Rainbow Lorikeet|AU|0|28|forest,urban|nectar,fruit|
+Psittacula krameri|红领绿鹦鹉|Rose-ringed Parakeet|IM,AT,PA|0|40|urban,forest,farmland|seeds,fruit|
+Archilochus colubris|红喉北蜂鸟|Ruby-throated Hummingbird|NA,NT|1|8|forest,urban|nectar,insects|
+Calypte anna|安氏蜂鸟|Anna's Hummingbird|NA|0|10|urban,shrub|nectar,insects|
+Ramphastos toco|鞭笞巨嘴鸟|Toco Toucan|NT|0|60|forest,savanna|fruit|
+Buceros bicornis|双角犀鸟|Great Hornbill|IM|0|105|forest|fruit|
+Struthio camelus|非洲鸵鸟|Common Ostrich|AT|0|230|savanna,desert|plants|
+Dromaius novaehollandiae|鸸鹋|Emu|AU|0|170|grassland,shrub|plants,insects|
+Rhea americana|大美洲鸵|Greater Rhea|NT|0|140|grassland|plants|
+Casuarius casuarius|南方鹤鸵|Southern Cassowary|AU|0|170|forest|fruit|
+Sagittarius serpentarius|蛇鹫|Secretarybird|AT|0|135|savanna,grassland|vertebrates|F
+Balearica regulorum|灰冠鹤|Grey Crowned Crane|AT|0|105|wetland,savanna|omnivore|
+Nipponia nippon|朱鹮|Crested Ibis|PA|0|78|wetland,farmland,forest|invertebrates,fish|F
+Leucogeranus leucogeranus|白鹤|Siberian Crane|PA|1|135|wetland,tundra,lake|plants|F
+Grus japonensis|丹顶鹤|Red-crowned Crane|PA|1|150|wetland|omnivore|F
+Calidris pygmaea|勺嘴鹬|Spoon-billed Sandpiper|PA,IM|1|15|tundra,coast|invertebrates|F
+Thalasseus bernsteini|中华凤头燕鸥|Chinese Crested Tern|PA,IM|1|42|coast,ocean|fish|F
+Platalea minor|黑脸琵鹭|Black-faced Spoonbill|PA,IM|1|76|coast,wetland|fish,invertebrates|F
+Aythya baeri|青头潜鸭|Baer's Pochard|PA,IM|1|46|lake,wetland|plants,invertebrates|F
+Mergus squamatus|中华秋沙鸭|Scaly-sided Merganser|PA,IM|1|57|river|fish|F
+Ciconia boyciana|东方白鹳|Oriental Stork|PA|1|115|wetland,lake|fish|F
+Emberiza aureola|黄胸鹀|Yellow-breasted Bunting|PA,IM|1|15|wetland,grassland,farmland|seeds,insects|F
+Strigops habroptilus|鸮鹦鹉|Kakapo|AU|0|60|forest,shrub|plants|F
+Gymnogyps californianus|加州神鹫|California Condor|NA|0|125|mountain,shrub|vertebrates|F
+Pithecophaga jefferyi|菲律宾雕|Philippine Eagle|IM|0|100|forest|vertebrates|F
+Cyanopsitta spixii|斯氏鹦鹉|Spix's Macaw|NT|0|56|forest,savanna|seeds|F
+Anodorhynchus hyacinthinus|紫蓝金刚鹦鹉|Hyacinth Macaw|NT|0|100|savanna,forest|seeds|F
+Balaeniceps rex|鲸头鹳|Shoebill|AT|0|120|wetland|fish|F
+Grus americana|美洲鹤|Whooping Crane|NA|1|150|wetland|omnivore|F
+Branta sandvicensis|夏威夷黑雁|Nene|OC|0|42|grassland,shrub|plants|F
+Apteryx mantelli|北岛褐几维|North Island Brown Kiwi|AU|0|45|forest|invertebrates|F
+Gorsachius magnificus|海南鳽|White-eared Night Heron|PA,IM|0|58|forest,river|fish,invertebrates|F
+Grus nigricollis|黑颈鹤|Black-necked Crane|PA,IM|1|139|wetland,mountain|omnivore|F
+Crossoptilon mantchuricum|褐马鸡|Brown Eared Pheasant|PA|0|100|forest,mountain|plants|F
+Pavo muticus|绿孔雀|Green Peafowl|IM|0|210|forest,river|omnivore|F
+Otis tarda|大鸨|Great Bustard|PA|1|100|grassland,farmland|omnivore|F
+Oxyura leucocephala|白头硬尾鸭|White-headed Duck|PA|1|46|lake,wetland|plants,invertebrates|F
+Rhinoplax vigil|盔犀鸟|Helmeted Hornbill|IM|0|120|forest|fruit|F
+Haliaeetus pelagicus|虎头海雕|Steller's Sea Eagle|PA|1|100|coast,river|fish|F
+Aquila heliaca|白肩雕|Eastern Imperial Eagle|PA,IM|1|80|grassland,forest|vertebrates|F
+Falco cherrug|猎隼|Saker Falcon|PA,IM,AT|1|52|grassland,desert|vertebrates|F
+Gyps bengalensis|白背兀鹫|White-rumped Vulture|IM|0|90|farmland,savanna|vertebrates|F
+Necrosyrtes monachus|冠兀鹫|Hooded Vulture|AT|0|70|savanna,urban|vertebrates|F
+Psittacus erithacus|非洲灰鹦鹉|Grey Parrot|AT|0|33|forest|seeds,fruit|F
+Spheniscus demersus|非洲企鹅|African Penguin|AT|0|65|coast,ocean|fish|F
+Megadyptes antipodes|黄眼企鹅|Yellow-eyed Penguin|AU|0|65|coast,forest|fish|F
+Diomedea amsterdamensis|阿岛信天翁|Amsterdam Albatross|AT,AU|1|110|ocean|fish|F
+Numenius tenuirostris|细嘴杓鹬|Slender-billed Curlew|PA|1|39|wetland,grassland|invertebrates|F
+Calidris tenuirostris|大滨鹬|Great Knot|PA,IM,AU|1|28|tundra,coast|invertebrates|F
+Leucopsar rothschildi|长冠八哥|Bali Myna|IM|0|25|forest,savanna|fruit,insects|F
+Garrulax courtoisi|黄喉噪鹛|Blue-crowned Laughingthrush|PA,IM|0|23|forest,urban|insects,fruit|F
+Hydrornis gurneyi|泰国八色鸫|Gurney's Pitta|IM|0|21|forest|invertebrates|F
+Harpia harpyja|角雕|Harpy Eagle|NT|0|100|forest|vertebrates|F
+Pharomachrus mocinno|凤尾绿咬鹃|Resplendent Quetzal|NT|0|38|forest,mountain|fruit|F
+Porphyrio hochstetteri|南秧鸡|South Island Takahe|AU|0|63|grassland,mountain|plants|F
+Mergus octosetaceus|巴西秋沙鸭|Brazilian Merganser|NT|0|55|river|fish|F
+Syrmaticus reevesii|白冠长尾雉|Reeves's Pheasant|PA|0|180|forest,mountain|omnivore|F
+Tragopan caboti|黄腹角雉|Cabot's Tragopan|PA|0|60|forest,mountain|plants|F
+Ardea insignis|白腹鹭|White-bellied Heron|IM|0|127|river|fish|F
+Aquila adalberti|西班牙雕|Spanish Imperial Eagle|PA|0|80|forest,grassland|vertebrates|F
+Rhynochetos jubatus|鹭鹤|Kagu|AU|0|55|forest|invertebrates|F
+Geronticus eremita|隐鹮|Northern Bald Ibis|PA,AT|1|75|desert,coast,grassland|invertebrates|F
+Fregata andrewsi|白腹军舰鸟|Christmas Frigatebird|IM,AU|0|95|ocean,coast|fish|F
+Sarcogyps calvus|黑兀鹫|Red-headed Vulture|IM|0|80|savanna,farmland|vertebrates|F
+Corvus hawaiiensis|夏威夷乌鸦|Hawaiian Crow|OC|0|50|forest|omnivore|F
+Pezoporus wallicus|地鹦鹉|Ground Parrot|AU|0|30|shrub,grassland|seeds|F
+Sitta yunnanensis|滇䴓|Yunnan Nuthatch|PA,IM|0|12|forest,mountain|insects,seeds|F
+Emberiza jankowskii|栗斑腹鹀|Jankowski's Bunting|PA|1|16|grassland,shrub|seeds,insects|F
+Cygnus columbianus|小天鹅|Tundra Swan|PA,NA|1|130|tundra,lake,wetland|plants|
+Ciconia nigra|黑鹳|Black Stork|PA,AT,IM|1|100|river,forest,wetland|fish|

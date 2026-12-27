@@ -1,0 +1,496 @@
+/* 舆图：用暖灰经纬和浅石青水面衬托原始观测点。 */
+.atlas-page {
+  width: min(96%, 1690px);
+  max-width: none;
+  padding-top: 22px;
+}
+main .atlas-heading h1 {
+  font-size: clamp(32px, 2.65vw, 46px);
+}
+.atlas-heading {
+  padding-bottom: 18px;
+  border-bottom: 1px solid #805e352e;
+}
+.atlas-heading p {
+  font-size: 15px;
+  padding: 4px 0 4px 20px;
+  border-color: #b49462b3;
+}
+.atlas-shell {
+  gap: clamp(18px, 1.9vw, 38px);
+}
+body .atlas-shell > aside.paper-card {
+  background: none;
+  border: 0;
+  padding: 0 18px 8px 0;
+  border-right: 1px solid #8e795142;
+  box-shadow: none;
+}
+.atlas-shell > aside h2.hand,
+.filter-sheet h2.hand {
+  font-size: 26px;
+  color: var(--pine);
+  font-weight: 600;
+}
+.atlas-shell > aside legend,
+.atlas-shell > aside label,
+.filter-sheet legend {
+  color: #30483f;
+  font: 600 16px/1.5 var(--field-serif);
+  letter-spacing: 0.05em;
+}
+.atlas-shell > aside input,
+.filter-sheet input {
+  background: #fffdf79c;
+  border: 1px solid #81724b63;
+  border-radius: 2px;
+  min-height: 41px;
+}
+.atlas-shell :is(.sheet-paper, aside) fieldset {
+  padding-top: 11px;
+  border-top: 1px solid #84693e2f;
+}
+.atlas-shell :is(.sheet-paper, aside) fieldset legend {
+  padding-right: 10px;
+  margin: 0;
+}
+.atlas-shell :is(.sheet-paper, aside) fieldset > div {
+  gap: 6px 8px;
+}
+.atlas-shell fieldset > div > span.rounded-full {
+  border-radius: 2px;
+  border-color: #59401b26;
+  background-color: #fdfbf36e;
+  font-size: 13px;
+}
+.atlas-shell fieldset > div > span.rounded-full:has(button[aria-pressed='true']) {
+  background-color: #1c524a;
+  color: #fffae8;
+  border-color: #1c524a;
+}
+.atlas-shell fieldset > div > span.rounded-full button {
+  border-radius: 1px;
+  padding: 5px 9px;
+}
+.atlas-shell fieldset > div > span.rounded-full:not(:has(button[aria-pressed='true'])):hover {
+  background: #eee4c9;
+  border-color: #9d764e60;
+}
+.atlas-tools {
+  padding-bottom: 13px;
+}
+.atlas-tabs {
+  border: none;
+  border-radius: 1px;
+  background: transparent;
+  padding: 0;
+  gap: 0;
+}
+.atlas-tabs button {
+  border: 0;
+  border-bottom: 2px solid #ab996446;
+  position: relative;
+  border-radius: 0;
+  padding: 8px 23px 13px;
+  font-size: 15px;
+}
+.atlas-tabs button:hover {
+  color: #884321;
+  background: #fef9e8;
+}
+.atlas-tabs button[aria-selected='true'] {
+  border-color: var(--cinnabar);
+  background: none;
+  color: #983e29;
+  box-shadow: none;
+  font-weight: 600;
+}
+.atlas-tools > p {
+  font-size: 14px;
+  color: #42534b;
+}
+body .atlas-focus.paper-card {
+  position: relative;
+  background: linear-gradient(90deg, #eae7d5, #fdfbf3ba 62%, #e5eaddcc);
+  border: none;
+  border-left: 3px solid var(--gold);
+  border-radius: 1px;
+  margin-bottom: 12px;
+  padding: 8px 15px;
+}
+.atlas-focus > img {
+  width: 55px;
+  height: 55px;
+  border-radius: 0;
+  mask-image: radial-gradient(ellipse 63% 64%, #000 52%, transparent);
+}
+.atlas-focus .bird-name {
+  font: 600 21px var(--field-serif);
+}
+.atlas-focus .bird-latin {
+  font-weight: 400;
+  font-size: 16px;
+}
+.atlas-focus .focus-actions > a,
+.atlas-focus .focus-actions > button {
+  border-radius: 2px;
+  box-shadow: none;
+}
+.atlas-focus .focus-actions > .ask-now {
+  color: #fff4d6;
+  background: #1d4d46;
+  border-color: #1d4d46;
+  padding: 8px 15px;
+}
+.atlas-focus .focus-actions > .ask-now:hover {
+  background: #10322e;
+}
+.atlas-focus .focus-actions > a {
+  background: none;
+  color: #264c43;
+  border: 1px solid #47746766;
+  padding: 8px 15px;
+}
+body .atlas-flat,
+body .atlas-globe {
+  border: 1px solid #ac976f60;
+  border-radius: 2px;
+  overflow: hidden;
+  background: #f7f2df;
+}
+body .atlas-flat > svg {
+  background: linear-gradient(0deg, #f4ecd7, #fefcf4);
+}
+body .atlas-flat #sea stop:first-child {
+  stop-color: #b4d7d0;
+}
+body .atlas-flat #sea stop:last-child {
+  stop-color: #80b2b4;
+}
+body .atlas-flat image {
+  filter: saturate(0.8) sepia(0.17) contrast(1.02);
+}
+body .atlas-flat #blob-month stop:first-child {
+  stop-color: #004e43;
+}
+body .atlas-flat #blob-month stop:nth-child(2) {
+  stop-color: #17755b;
+}
+body .atlas-flat .map-legend {
+  background: #fdfaf0ee;
+  border: 1px solid #98704048;
+  border-radius: 2px;
+  box-shadow: none;
+}
+body .atlas-flat div.top-3 button {
+  border-radius: 2px;
+  background: #fffceeef;
+  box-shadow: none;
+  border: 1px solid #98704040;
+}
+body .atlas-globe .earth-frame {
+  background: radial-gradient(ellipse at 50% 55%, #244849 0%, #0c2b35 54%, #061820 100%) !important;
+}
+body .atlas-flat #sea + path {
+  stroke: #afaa8f;
+}
+body .calendar.paper-card {
+  background: #fdfbf182;
+  border: 0;
+  border-bottom: 1px solid #886b453d;
+  padding: 11px 16px 12px;
+  margin-top: 0;
+  box-shadow: none;
+}
+body .calendar-head strong {
+  font: 600 24px var(--ink-title);
+  letter-spacing: 0.055em;
+  color: #14463c;
+}
+body .calendar-head span {
+  font-size: 14px;
+  color: #365447;
+  font-variant-numeric: tabular-nums;
+}
+body .calendar-head button {
+  border-radius: 2px;
+  padding: 8px 16px;
+  font-size: 14px;
+  box-shadow: none;
+}
+body .calendar-months button {
+  border-radius: 2px;
+  font-size: 14px;
+  letter-spacing: 0.03em;
+}
+body .calendar-months button[aria-pressed='true'] {
+  background: #a94029;
+  color: #fff9e5;
+}
+body .calendar > p {
+  color: #596055;
+  line-height: 1.65;
+}
+body .map-notice {
+  padding-block: 1px 8px;
+}
+body .map-notice .field-link {
+  font-size: 14px;
+  color: #8a462c;
+}
+body .atlas-browse > h2 {
+  font-size: 25px;
+  font-weight: 600;
+  margin: 5px 0 12px;
+}
+body .gallery-entry > .watercolour-grid {
+  border-bottom: none;
+  padding-bottom: 4px;
+}
+body .gallery-entry {
+  border-bottom: 1px solid #82704b4a;
+}
+body .gallery-entry .field-link {
+  margin-top: 0;
+}
+@media (min-width: 1024px) {
+  .atlas-shell {
+    grid-template-columns: clamp(218px, 18.2vw, 290px) minmax(0, 1fr);
+  }
+  .atlas-focus ~ .atlas-flat > svg {
+    max-height: clamp(300px, calc(100svh - 482px), 600px);
+  }
+  .atlas-focus ~ .atlas-globe {
+    max-height: clamp(300px, calc(100svh - 482px), 600px);
+  }
+  .atlas-content:has(.map-notice) .atlas-focus ~ .atlas-flat > svg {
+    max-height: clamp(285px, calc(100svh - 522px), 600px);
+  }
+}
+@media (min-width: 1024px) and (max-height: 820px) {
+  .atlas-page {
+    padding-top: 15px;
+  }
+  .atlas-heading {
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+  }
+  .atlas-tools {
+    padding-bottom: 9px;
+  }
+  body .atlas-focus.paper-card {
+    padding: 5px 10px;
+    margin-bottom: 8px;
+  }
+  .atlas-focus > img {
+    width: 51px;
+    height: 51px;
+  }
+  body .calendar.paper-card {
+    padding: 8px 14px 9px;
+  }
+  .atlas-focus ~ .atlas-flat > svg,
+  .atlas-focus ~ .atlas-globe {
+    max-height: clamp(287px, calc(100svh - 420px), 407px);
+  }
+  body .calendar-head button {
+    font-size: 13px;
+    padding: 6px 11px;
+  }
+  .atlas-content:has(.map-notice) .atlas-focus ~ .atlas-flat > svg {
+    max-height: clamp(270px, calc(100svh - 464px), 407px);
+  }
+}
+@media (max-width: 1023px) {
+  .atlas-page {
+    width: 100%;
+  }
+  .atlas-tabs button {
+    font-size: 15px;
+    padding: 10px 15px;
+  }
+  .small-filters > button {
+    border-radius: 2px;
+  }
+  .atlas-heading {
+    padding-bottom: 11px;
+    row-gap: 6px;
+  }
+  .filter-sheet {
+    border-radius: 2px;
+  }
+}
+@media (max-width: 640px) {
+  .atlas-page {
+    padding-top: 12px;
+  }
+  .atlas-heading p {
+    padding: 1px 0 0;
+    font-size: 14px;
+  }
+  .atlas-tabs button {
+    font-size: 14px;
+    padding: 10px 9px;
+  }
+  .atlas-tools {
+    gap: 7px;
+    padding-bottom: 9px;
+  }
+  .atlas-tools > p {
+    font-size: 13px;
+  }
+  body .atlas-focus.paper-card {
+    padding: 8px 9px;
+    gap: 6px 10px;
+  }
+  .atlas-focus .focus-actions {
+    gap: 6px;
+  }
+  .atlas-focus .focus-actions > a,
+  .atlas-focus .focus-actions > .ask-now {
+    padding: 7px 10px;
+  }
+  .atlas-focus .bird-name {
+    font-size: 17px;
+  }
+  .atlas-focus .bird-latin {
+    font-size: 14px;
+  }
+  body .atlas-flat .map-legend {
+    border: 0;
+    background: none;
+  }
+  body .calendar.paper-card {
+    padding: 10px 7px 12px;
+  }
+  body .calendar-head strong {
+    font-size: 19px;
+  }
+  body .calendar-head button {
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+  body .calendar-head span {
+    font-size: 12px;
+    line-height: 1.45;
+  }
+}
+@media (max-width: 380px) {
+  .atlas-tabs button {
+    font-size: 13px;
+    padding-inline: 7px;
+  }
+  body .calendar-head button {
+    padding-inline: 7px;
+    font-size: 12px;
+  }
+  .atlas-focus .focus-actions > a,
+  .atlas-focus .focus-actions > .ask-now {
+    padding: 7px 8px;
+  }
+}
+/* 右页贴在地图上，不虚化重要线索。 */
+dialog.ask-sheet::backdrop {
+  background: #09252840;
+  backdrop-filter: none;
+}
+dialog.ask-sheet {
+  background-color: #f9f5e8;
+  background-image: var(--paper-noise);
+  border-left: 1px solid #b19a68;
+  box-shadow: -14px 0 44px #10262126;
+  width: min(480px, 95vw);
+}
+.ask-inner {
+  gap: 17px;
+  padding: 24px;
+}
+.ask-inner > header {
+  margin: -24px -24px 0;
+  padding: 25px 22px 23px;
+  background:
+    linear-gradient(90deg, #04262de3, #0a2629a3),
+    url(/ink/night.png) left 57%/190% auto;
+  color: #fcf6dc;
+  border-bottom: 2px solid #bc9a5a;
+}
+.ask-inner > header .hand {
+  font-size: 32px;
+  font-weight: 500;
+  color: #fbe6ba;
+}
+.ask-inner > header .bird-name,
+.ask-inner > header i {
+  color: #fffbeb;
+}
+.ask-inner > header > button {
+  color: #f7e5c1;
+}
+.ask-inner .chat-embedded section {
+  border: 0;
+  background: none;
+}
+.ask-inner .chat-embedded form textarea {
+  background: #fffef6;
+  border-radius: 2px;
+}
+.ask-inner .chat-embedded form button {
+  border-radius: 2px;
+}
+body .call-comparison {
+  border: 1px solid #49716540;
+  border-left: 2px solid #356259;
+  background-color: #eaeee2;
+  border-radius: 1px;
+}
+body .comparison-track i {
+  border-radius: 0;
+  background: #1b5c53;
+}
+body .call-comparison .field-link {
+  color: #7c381e;
+}
+body .chat-embedded .watercolour-compact .bird-name {
+  font-size: 17px;
+}
+body .chat-embedded .watercolour-compact .bird-latin {
+  font-size: 14px;
+}
+@media (max-width: 640px) {
+  dialog.ask-sheet {
+    width: 100%;
+    height: 84dvh;
+    max-height: 90dvh;
+    border-radius: 16px 16px 0 0;
+  }
+  .ask-inner {
+    padding: 17px;
+    gap: 10px;
+  }
+  .ask-inner > header {
+    margin: -17px -17px 0;
+    padding: 16px 17px;
+  }
+  .ask-inner > header .hand {
+    font-size: 26px;
+  }
+}
+body:has(.nav-listen[aria-current='page']):before {
+  opacity: 0.19;
+}
+body:has(.natural-page:not([style*='display: none'])):before {
+  mask-image: linear-gradient(90deg, #000, transparent 83%), linear-gradient(transparent 26%, #000 98%);
+  mask-composite: intersect;
+}
+body .signal-panel small {
+  letter-spacing: 0;
+}
+main > div:has(> .sound-grid) > header > p {
+  max-width: min(1020px, 90%);
+  text-wrap: pretty;
+}
+@media (max-width: 780px) {
+  main > div:has(> .sound-grid) > header > p {
+    max-width: 100%;
+  }
+}
