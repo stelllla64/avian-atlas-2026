@@ -1,0 +1,39 @@
+1:"$Sreact.fragment"
+2:"/avian-atlas-2026/_next/static/chunks/1ua2kfq9s-me6.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+b:I[97367,["$2"],"OutletBoundary"]
+c:"$Sreact.suspense"
+e:"ViewportBoundary"
+f:I[97367,["$2"],"$e"]
+11:"MetadataBoundary"
+12:I[97367,["$2"],"$11"]
+14:I[68027,[],"default",1]
+:HL["/avian-atlas-2026/_next/static/chunks/39rskujx1cuee.css","style"]
+:HL["/avian-atlas-2026/_next/static/chunks/2-ezky-jdnj8e.css","style"]
+5:X
+9:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$La",null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":false,"v":null}}]]
+8:[["children",{"s":"settings","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q9"}]]
+6:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/avian-atlas-2026/_next/static/chunks/39rskujx1cuee.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","link","1",{"rel":"stylesheet","href":"/avian-atlas-2026/_next/static/chunks/2-ezky-jdnj8e.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/avian-atlas-2026/_next/static/chunks/2307omoiq18cd.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/avian-atlas-2026/_next/static/chunks/2sggrxgd3pu8s.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/avian-atlas-2026/_next/static/chunks/0nhrkdn7jq727.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/avian-atlas-2026/_next/static/chunks/3sbclx_afkzkr.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/avian-atlas-2026/_next/static/chunks/3-k9ch3w4sajh.js","async":true,"nonce":"$undefined"}],["$","script","script-5",{"src":"/avian-atlas-2026/_next/static/chunks/0ga2ih-zmaqz7.js","async":true,"nonce":"$undefined"}]],"$L7"]}],"p":false,"v":null},"c":"$Q8"}]]
+0:{"P":null,"c":["","en","settings",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$5"},"c":"$Q6"},"h":{"r":["$","$1","h",{"children":[null,["$","$Lf",null,{"children":"$L10"}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":"$L13"}]}],null]}],null]}],"p":false,"v":null}},"m":"$undefined","G":["$14",[]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","l":"$undefined","p":"$undefined","d":"$undefined","b":"DgfN1RxFwPdJn8urT_qJm"}
+15:"/avian-atlas-2026/_next/static/chunks/2307omoiq18cd.js"
+16:"/avian-atlas-2026/_next/static/chunks/2sggrxgd3pu8s.js"
+17:"/avian-atlas-2026/_next/static/chunks/0nhrkdn7jq727.js"
+18:"/avian-atlas-2026/_next/static/chunks/3sbclx_afkzkr.js"
+19:"/avian-atlas-2026/_next/static/chunks/3-k9ch3w4sajh.js"
+1a:"/avian-atlas-2026/_next/static/chunks/0ga2ih-zmaqz7.js"
+1b:I[41290,["$15","$16","$17","$18","$19","$1a"],"JourneyObserver"]
+1c:I[77842,["$15","$16","$17","$18","$19","$1a"],"MonthFlight"]
+1d:I[57210,["$15","$16","$17","$18","$19","$1a"],"SiteNav"]
+1e:I[86696,["$15","$16","$17","$18","$19","$1a"],"Providers"]
+1f:"/avian-atlas-2026/_next/static/chunks/2bq298pmq_qxd.js"
+20:I[69219,["$15","$16","$17","$18","$19","$1a","$1f"],"default"]
+21:I[18203,["$15","$16","$17","$18","$19","$1a"],"AskDrawer"]
+22:I[41290,["$15","$16","$17","$18","$19","$1a"],"ReturnLink"]
+5:C
+7:["$","html",null,{"data-scroll-behavior":"smooth","lang":"en","className":"scroll-smooth","children":["$","body",null,{"className":"font-serif","data-edition":"avian-wing","children":[["$","a",null,{"href":"#main","className":"skip-link","children":"Skip to main content"}],["$","$L1b",null,{"locale":"en"}],["$","$L1c",null,{}],["$","$L1d",null,{"locale":"en"}],["$","main",null,{"id":"main","className":"pt-16 min-h-[calc(100dvh-4rem)]","children":["$","$L1e",null,{"children":[["$","$L3",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L4",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","$L20",null,{}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}],["$","$L21",null,{"locale":"en"}]]}]}],["$","footer",null,{"className":"site-foot border-t border-line mt-16","children":["$","div",null,{"className":"max-w-7xl mx-auto px-4 sm:px-6 py-8 text-xs text-ink-faint leading-relaxed","children":["$","p",null,{"children":[["$","span",null,{"className":"hand text-base text-ink-soft mr-2","children":"AvianAtlas"}],"Data from GBIF, Wikipedia and the IUCN Red List (via GBIF). Illustrations are AI-generated and for reference only."]}]}]}]]}]}]
+a:["$","div",null,{"className":"max-w-3xl mx-auto px-4 sm:px-6 pt-8 pb-16 space-y-8","children":[["$","header",null,{"children":[["$","$L22",null,{"locale":"en","optional":true}],["$","h1",null,{"className":"hand text-4xl mb-2","children":"Preview info"}],["$","p",null,{"className":"text-ink-soft leading-relaxed","children":"AvianAtlas · Team 这是鹦鹉吗？"}]]}],["$","div",null,{"className":"paper-card p-6 space-y-4","children":[["$","h2",null,{"className":"hand text-3xl","children":"Static preview"}],["$","p",null,{"children":"Explore maps, birdsong, and record comparisons. Queries use local keyword search. Images are only previewed. The live model, vector search and MCP require a full installation."}],["$","a",null,{"className":"field-link","href":"/avian-atlas-2026/intro/","children":["About the project"," →"]}]]}]]}]
+10:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]
+23:I[27201,["$2"],"IconMark"]
+d:null
+13:[["$","title","0",{"children":"Preview info · AvianAtlas · AvianAtlas"}],["$","meta","1",{"name":"description","content":"242 common and endangered birds laid out on a paper world map: where they live, where they fly each month, and how close they are to disappearing."}],["$","link","2",{"rel":"icon","href":"/avian-atlas-2026/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L23","3",{}]]

@@ -1,0 +1,7 @@
+:HL["/avian-atlas-2026/_next/static/chunks/39rskujx1cuee.css","style"]
+:HL["/avian-atlas-2026/_next/static/chunks/2-ezky-jdnj8e.css","style"]
+4:[["children",{"s":"__PAGE__","h":160}]]
+3:[["children",{"s":{"n":"id","t":"d","k":"turdus-merula","s":[]},"h":96,"c":"$Q4"}]]
+2:[["children",{"s":"species","h":96,"c":"$Q3"}]]
+1:[["children",{"s":{"n":"locale","t":"d","k":"en","s":[]},"h":112,"c":"$Q2"}]]
+0:{"b":"DgfN1RxFwPdJn8urT_qJm","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
